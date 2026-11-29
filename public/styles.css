@@ -96,3 +96,18 @@
 .weekly th,.weekly td{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left}
 .weekly caption{text-align:left;font-weight:bold;margin:12px 0}
 @media(max-width:700px){.leadgrid,.details article{grid-template-columns:1fr}.leadgrid img{height:290px;object-position:50% 38%}.details article{gap:4px}.weekly th,.weekly td{font-size:14px}}
+
+.staff-portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+    align-self: center;
+    justify-self: center;
+}
+#andrew-pepin .staff-portrait { max-width: 390px; }
+#stefany-padula .staff-portrait { max-width: 416px; }
+@media (max-width: 760px) {
+    .staff-portrait { max-height: 440px; }
+}
