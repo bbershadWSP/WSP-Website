@@ -16,7 +16,7 @@ Preserve existing page paths. `/general-fitness2` permanently redirects to `/`; 
 
 ## Forms and launch validation
 
-Inquiry form uses FormSubmit to `info@warriorsportsperformance.com`. Test activation and inbox delivery from the deployed origin, checking Spam. Trial session two is arranged manually with Ben. Ask before creating actual memberships, payments, or customer notifications.
+Inquiry form uses FormSubmit to `info@warriorsportsperformance.com`. Test activation and inbox delivery from the deployed origin, checking Spam. Ask before creating actual memberships, payments, or customer notifications.
 
 Before domain changes save the complete Namecheap DNS zone, including A/AAAA/CNAME, MX, SPF, DKIM, DMARC and verification records. Change only website records to the exact values Cloudflare supplies. Verify HTTPS, www redirects, bookings, inquiry delivery and business email before retiring previous hosting.
 
@@ -26,9 +26,7 @@ Rollback: restore the prior website A/AAAA/CNAME records from the dated DNS back
 
 Owner: `bbershad@warriorsportsperformance.com`. Search Console domain ownership was auto-verified October 13, 2026 using existing DNS; no records were edited. GA4 account `411816447`, property `558745274` (WSP Website), stream `16121894906`, measurement ID `G-R6YB4B784B`. New York time, USD, optional Analytics emails and account data sharing off.
 
-`public/analytics.js` is included only in indexing-enabled production builds and checks for the HTTPS apex/www production domain. Local and Pages preview visits do not send data. Custom events: `booking_link_click`, `phone_click`, `email_click`, `inquiry_submit_attempt`. None represents completed booking or confirmed delivery, and no form fields are included. Automatic GA4 form interactions and site search are off.
-
-Current code also handles `trial_registration_success` after a matching Zen Planner free-trial success message from the actual embedded widget. It validates the sender origin, iframe window, path, and widget ID, suppresses repeat messages per iframe, and sends no person ID or event label. This is a provider confirmation signal, not a paid membership start. Verify current GA4 key-event configuration and reconcile real registrations with Studio before treating analytics totals as a business-outcome baseline. The October 13 notes below describe the original launch and predate this listener; inquiry delivery still has no confirmed-success event.
+`public/analytics.js` is included only in indexing-enabled production builds and checks for the HTTPS apex/www production domain. Local and Pages preview visits do not send data. Custom events: `get_started_click`, `phone_click`, `email_click`, `inquiry_submit_attempt`. None represents completed booking or confirmed delivery, and no form fields are included. Automatic GA4 form interactions and site search are off.
 
 After the domain switches to Cloudflare:
 
